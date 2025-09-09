@@ -25,7 +25,7 @@ const Home = () => {
   );
 
   const handleSelect = (id) => {
-    navigate(`/hospital/${id}`);
+    navigate(`/hospitalprofile/${id}`);
   };
 
   return (
