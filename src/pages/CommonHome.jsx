@@ -7,7 +7,7 @@ export default function CommonHome() {
     { name: "Pragathija S", photo: "/OtherPhotos/Pragathija.jpg", link: "https://www.linkedin.com/in/pragathija-s?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" },
     { name: "Mano Sathiya Moorthi M", photo: "/OtherPhotos/Sathiya.jpg", link: "https://www.linkedin.com/in/mano-sathiya-moorthi-76b104332?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" },
     { name: "Bala Nithya M", photo: "/OtherPhotos/BalaNithya.jpg", link: "https://www.linkedin.com/in/bala-nithya-m-89781b309?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" },
-    { name: "Barath Kumar V", photo: "/OtherPhotos/Barath.jpg", link: "https://www.linkedin.com/in/barath-kumar" },
+    { name: "Barath Kumar V", photo: "/OtherPhotos/Barath.jpg", link: "https://www.linkedin.com/in/v-barath-kumar-5a69a8327" },
   ];
 
   return (

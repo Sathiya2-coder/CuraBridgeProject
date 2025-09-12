@@ -28,6 +28,8 @@ import PatientSpotlight from './pages/PatientSpotlight'
 import Pharmacy from './pages/Pharmacy'
 
 
+
+
 function Private({ children }) {
   const { token } = useAuth();
   if (!token) return <Navigate to="/commonhome" replace />;
@@ -47,7 +49,6 @@ export default function App() {
       <Route path="/doctorhome" element={<Private><DoctorHome /></Private>} />
       <Route path="/hospitalprofile/:id" element={<Private><HospitalProfile /></Private>} />
       <Route path="/commonhome" element={<CommonHome />} /> {/* Add route for CommonHome */}
-      <Route path="/pharmacy" element={<Pharmacy />} />  
 
       <Route path="/dashboard" element={<Private><Dashboard /></Private>} />
       <Route path="/appointments" element={<Private><Appointments /></Private>} />
@@ -68,6 +69,7 @@ export default function App() {
       <Route path="/docmeet" element={<Private><DocMeet /></Private>} />
       <Route path="/docprofile" element={<Private><DocProfile /></Private>} />
       <Route path="/patientspotlight" element={<Private><PatientSpotlight /></Private>} />
+      <Route path="/pharmacy" element={<Pharmacy />} />
 
       <Route path="*" element={<Navigate to="/commonhome" replace />} />
     </Routes>
